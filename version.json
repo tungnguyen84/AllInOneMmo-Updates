@@ -1,6 +1,6 @@
 {
-  "version": "8.0.7.5",
+  "version": "8.0.7.6",
   "update_url": "http://14.224.195.16/aio/update.zip",
-  "changelog": "Bản nâng cấp & sửa lỗi 8.0.7.5\n[Review Phim]\n- Cảnh thiếu bằng chứng không dừng cả phim, DeepSeek V4.1 nhanh hơn.\n[Xưởng Video Short]\n- Kho server tách Tiếng Việt/English, mặc định nền 85%, âm 100%.\n[Ghép video nhạc VIP]\n- Sóng theo nhạc thật, thời lượng video sau ± ngẫu nhiên.\n[Thumbnail]\n- Thêm nút Mở thư mục trên từng dòng tạo hàng loạt.\n[Nhà cung cấp AI]\n- Sửa lỗi tiêu đề ChatGPT Local, đọc ảnh theo nhà cung cấp đang bật.",
+  "changelog": "Bản nâng cấp & sửa lỗi 8.0.7.6\n[Xưởng Video Short]\n- Nhập Excel tạo loạt dự án 4K (phôi, màu, nhạc, kho server).\n- Nới khung nền 4K; chia Batch Random, Cố định hoặc Chọn tay.\n[Quản lý Profile]\n- Thêm Đổi SEO Kênh chuẩn VidIQ trên menu chuột phải.\n- Tự cập nhật Camoufox Windows kèm kiểm tra SHA-256.\n[Tải video]\n- Lọc lượt xem tối thiểu (50K, 1M, 万...) khi quét video.\n[Review Phim]\n- Nới token kiểm chứng cảnh cho Gemini 2.5 Flash.",
   "is_critical": false
 }
