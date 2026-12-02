@@ -1,6 +1,6 @@
 {
-  "version": "8.0.7.6",
+  "version": "8.0.7.7",
   "update_url": "http://14.224.195.16/aio/update.zip",
-  "changelog": "Bản nâng cấp & sửa lỗi 8.0.7.6\n[Xưởng Video Short]\n- Nhập Excel tạo loạt dự án 4K (phôi, màu, nhạc, kho server).\n- Nới khung nền 4K; chia Batch Random, Cố định hoặc Chọn tay.\n[Quản lý Profile]\n- Thêm Đổi SEO Kênh chuẩn VidIQ trên menu chuột phải.\n- Tự cập nhật Camoufox Windows kèm kiểm tra SHA-256.\n[Tải video]\n- Lọc lượt xem tối thiểu (50K, 1M, 万...) khi quét video.\n[Review Phim]\n- Nới token kiểm chứng cảnh cho Gemini 2.5 Flash.",
+  "changelog": "Bản nâng cấp & sửa lỗi 8.0.7.7\n[Ghép video nhạc VIP]\n- Thêm 19 Form, 62 Karaoke, sóng/hạt Bass, Cover & nền HD.\n- Thêm tab Tải & cắt nhạc tách bài và xuất MP3 hàng loạt.\n[Review Phim]\n- Lưu Template, Tìm & Thay thế, AI viết lại nhiều cảnh.\n- Tự đọc ảnh cảnh không thoại qua chuỗi Vision ưu tiên.\n[Cắt Short Viral]\n- Tự cắt bù cho đủ số clip khi video ít thoại/không sub.\n[Tạo nhạc local]\n- Lưu tên file nhạc theo AIO_ kèm tiêu đề bài hát.",
   "is_critical": false
 }
