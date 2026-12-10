@@ -1,6 +1,6 @@
 {
-  "version": "8.0.7.7",
+  "version": "8.0.7.8",
   "update_url": "http://14.224.195.16/aio/update.zip",
-  "changelog": "Bản nâng cấp & sửa lỗi 8.0.7.7\n[Ghép video nhạc VIP]\n- Thêm 19 Form, 62 Karaoke, sóng/hạt Bass, Cover & nền HD.\n- Thêm tab Tải & cắt nhạc tách bài và xuất MP3 hàng loạt.\n[Review Phim]\n- Lưu Template, Tìm & Thay thế, AI viết lại nhiều cảnh.\n- Tự đọc ảnh cảnh không thoại qua chuỗi Vision ưu tiên.\n[Cắt Short Viral]\n- Tự cắt bù cho đủ số clip khi video ít thoại/không sub.\n[Tạo nhạc local]\n- Lưu tên file nhạc theo AIO_ kèm tiêu đề bài hát.",
+  "changelog": "Bản nâng cấp & sửa lỗi 8.0.7.8\n[Affiliate Video]\n- Dán ảnh AI tự điền, làm nhanh thư mục, học mẫu.\n- Duyệt ảnh, nối khung, biến thể Hook 3s.\n[AI]\n- Song song 10 luồng, tắt thinking Vision DeepSeek, chống treo stream.\n[Nhạc VIP]\n- Lệch số bài khác độ dài, tải YouTube ổn định.\n[Review & Short]\n- Xuất thư mục con, ẩn quét ảnh không thoại, sửa kiểm chứng AI.\n[Đa kênh]\n- Quét thư mục khớp Profile/nhóm, chặn trùng.",
   "is_critical": false
 }
